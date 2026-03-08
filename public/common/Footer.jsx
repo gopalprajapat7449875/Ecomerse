@@ -112,7 +112,7 @@ export default function Footer() {
     </div>
     <div className="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
       <span className="text-sm text-body sm:text-center">
-        © 2023 <a href="https://flowbite.com/">Flowbite™</a>. All Rights
+        © 2k26 <a href="https://flowbite.com/">Sasta Market limited</a>. All Rights
         Reserved.
       </span>
       <div className="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
